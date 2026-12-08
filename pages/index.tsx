@@ -13,20 +13,39 @@ import Seo from "../components/Seo";
 export default function Home() {
   const { loading, setLoading } = useContext(LoaderContext);
 
-  const cacheImages = async () => {
+  // const cacheImages = async () => {
+  //   setLoading(true);
+  //   const promises = images.map((src) => {
+  //     return new Promise<void>(function (resolve, reject) {
+  //       const img = new Image();
+  //       img.src = src;
+  //       img.onload = () => resolve();
+  //       img.onerror = () => reject();
+  //     });
+  //   });
+  //   await Promise.all(promises).then(() => {
+  //     setLoading(false);
+  //   });
+  // };
+
+    const cacheImages = async () => {
     setLoading(true);
     const promises = images.map((src) => {
-      return new Promise<void>(function (resolve, reject) {
+      return new Promise<void>((resolve) => {
         const img = new Image();
         img.src = src;
         img.onload = () => resolve();
-        img.onerror = () => reject();
+        img.onerror = () => {
+          console.warn("Failed to preload image:", src);
+          resolve(); // Resolve instead of reject so one missing image doesn't freeze the site
+        };
       });
     });
-    await Promise.all(promises).then(() => {
-      setLoading(false);
-    });
+
+    await Promise.all(promises);
+    setLoading(false);
   };
+
 
   useEffect(() => {
     cacheImages();

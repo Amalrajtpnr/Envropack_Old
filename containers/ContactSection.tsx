@@ -193,8 +193,7 @@ export default function ContactSection() {
         </div>
         <div className="lg:w-[44%]  sm500:w-[45%] h-full  lg:flex sm500:flex sm300:hidden flex-col lg:items-end sm500:items-center justify-center   ">
           <img
-            src="https://drive.google.com/uc?export=view&id=1EwT1P9zkPYhAY9IcQwFFPEeeZyh05TQc"
-            alt=""
+src="images/shop.jpg"            alt=""
             className={`${styles.image} w-[100%] lg:h-[78%] sm500:h-[65%]`}
           />
         </div>{" "}

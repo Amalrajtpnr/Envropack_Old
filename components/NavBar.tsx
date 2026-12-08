@@ -12,8 +12,7 @@ export default function NavBar() {
     >
       <div className="lg:w-[40%]  sm300:w-[90%] h-full flex flex-row items-center lg:justify-start   lg:ml-[5.5vw] sm500:ml-8 sm300:ml-3 ">
         <img
-          src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/logo1.svg?alt=media&token=a5ec18b6-e581-4026-b253-8a3b1b7c813a&_gl=1*1tq8pep*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5OTAyODY5Ni41LjEuMTY5OTAyODcyNC4zMi4wLjA."
-          alt=""
+src="/logo1.svg"           alt=""
           className={`${styles.logo} lg:w-[12%] sm300:w-[15%] sm500:w-[12%]  h-full`}
         />
         <h1

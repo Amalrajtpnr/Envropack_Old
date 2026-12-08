@@ -22,8 +22,7 @@ export default function Service() {
       <div className="lg:w-[20%] sm300:w-[65%] sm500:w-[20%]  sm500:h-[100%] lg:h-full flex flex-col items-center justify-start lg:mt-0 sm300:mt-8  sm500:mt-0">
         <img
           className="rounded-[15px] lg:h-[60%] min-h-[80px] min-w-[80px] lg:min-h-[230px] lg:min-w-[240px]"
-          src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/detergent1.jpg?alt=media&token=dcf1b17e-bf38-4f30-b140-46ee34f23a44&_gl=1*3mgg4m*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5ODk5OTAxMi40LjEuMTY5ODk5OTAyMC41Mi4wLjA."
-          alt=""
+src="/detergents.jpg"          alt=""
         />
         <h1
           className={`${styles.sub} lg:text-[1.2vw]  sm300:text-[13px] sm500:text-[18px] text-[#004E2B] text-center font-normal leading-6 lg:mt-6 sm300:mt-2 `}
@@ -44,15 +43,15 @@ export default function Service() {
           Best Cleaning Materials
         </h1>
       </div>{" "}
-      <div className="lg:w-[20%] sm300:w-[65%] sm500:w-[20%]  sm500:h-[100%] lg:h-full flex flex-col items-center justify-start lg:mt-0 sm300:mt-8 sm500:mt-0">
+      <div className="lg:w-[20%] sm300:w-[65%] sm500:w-[20%]  sm500:h-[100%] lg:h-full flex flex-col items-center justify-start lg:mt-0 sm300:mt-8 sm500:mt-0 ">
         <img
-          className="rounded-[15px] lg:h-[60%] min-h-[80px] min-w-[80px] lg:min-h-[230px] lg:min-w-[240px]"
+          className="rounded-[15px] lg:h-[60%] min-h-[80px] min-w-[80px] lg:min-h-[230px] lg:min-w-[240px] sm300:hidden sm500:flex "
           src="./Rectangle13.jpg"
           alt=""
         />
         {/* <img src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/bag1.jpg?alt=media&token=987f98c1-333e-467d-8c79-b8ff74191f66&_gl=1*k8trju*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5ODkzMTM2Mi4yLjEuMTY5ODkzMjA0Ny42MC4wLjA." alt="" /> */}
         <h1
-          className={`${styles.sub} lg:text-[1.2vw]  sm300:text-[13px] sm500:text-[18px] text-[#004E2B] text-center font-normal leading-6 lg:mt-6 sm300:mt-2 `}
+          className={`${styles.sub} lg:text-[1.2vw]  sm300:text-[13px] sm500:text-[18px] text-[#004E2B] text-center font-normal leading-6 lg:mt-6 sm300:mt-2 sm300:hidden sm500:flex`}
         >
           High quality Paper bags
         </h1>

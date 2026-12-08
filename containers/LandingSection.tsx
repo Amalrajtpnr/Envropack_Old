@@ -81,13 +81,11 @@ export default function LandingSection() {
       </div>
       <div className="lg:w-[40%] sm500:w-[43%] sm300:w-[100%] lg:h-full sm500:h-full sm300:h-[50%] flex flex-col items-center justify-start ">
         <img
-          src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/shipping.jpg?alt=media&token=898be929-f7be-4081-94db-9df8730e976d&_gl=1*1msly5c*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5ODkzNTk1Ny4zLjEuMTY5ODkzNjA1Ni41NC4wLjA."
-          className="w-full h-full lg:flex sm300:hidden sm500:flex"
+src="images/ship.jpg"          className="w-full h-full lg:flex sm300:hidden sm500:flex"
           alt=""
         />
         <img
-          src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/shippingmb.jpg?alt=media&token=4d129f45-ddef-4899-b70a-7dcb66de8a95&_gl=1*au6qdc*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5ODkzNTk1Ny4zLjEuMTY5ODkzNjMyMS41OS4wLjA."
-          className="w-full h-full sm300:flex lg:hidden sm500:hidden"
+src="images/shipm.jpg"            className="w-full h-full sm300:flex lg:hidden sm500:hidden"
           alt=""
         />
       </div>

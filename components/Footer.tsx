@@ -10,8 +10,7 @@ export default function Footer() {
       <div className="lg:w-[53%] sm500:w-[95%] sm300:w-[80%] lg:h-[100%] sm300:h-[100%] bg-[#E6F0EC] flex lg:flex-col sm500:flex-col sm300:flex-col lg:items-center sm300:items-center sm500:items-center justify-around  ">
         <div className="lg:w-[100%] sm500:w-[100%]   sm300:w-[100%] lg:h-[50%] sm500:h-[50%] sm300:h-[50%]  flex lg:flex-col sm500:flex-col sm300:flex-col items-center justify-center">
           <img
-            src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/logo1.svg?alt=media&token=a5ec18b6-e581-4026-b253-8a3b1b7c813a&_gl=1*1tq8pep*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5OTAyODY5Ni41LjEuMTY5OTAyODcyNC4zMi4wLjA."
-            alt=""
+src="/logo1.svg"            alt=""
             className={`${styles.logo} lg:w-[10%] sm500:w-[20%] sm300:w-[30%] sm300:h-[50%] lg:h-[100%]`}
           />
           <h1 className={`${styles.title} lg:text-[35px] sm300:text-[22px] font-bold text-[#004E2B] lg:mt-1 sm300:mt-2 sm500:mt-2`}>

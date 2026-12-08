@@ -38,8 +38,7 @@ export default function AboutSection() {
               What we’re trying to solve
             </h1>
             <img
-              src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/cup.jpg?alt=media&token=d5fec22d-1de0-48fa-bcb0-4cad0a4c6a9d&_gl=1*2qay0v*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5OTAyODY5Ni41LjEuMTY5OTAyODc4My42MC4wLjA."
-              alt=""
+src="/images/solve.jpg"              alt=""
               className="lg:w-[100%] sm300:w-[100%] sm500:w-[95%] lg:h-[80%] sm300:h-[80%] sm500:h-[80%] lg:flex sm300:hidden sm500:flex"
             />
           </div>{" "}
@@ -56,8 +55,7 @@ export default function AboutSection() {
               biodegradable products for all industries.
             </h1>
             <img
-              src="https://firebasestorage.googleapis.com/v0/b/envropack-14c71.appspot.com/o/cup.jpg?alt=media&token=d5fec22d-1de0-48fa-bcb0-4cad0a4c6a9d&_gl=1*2qay0v*_ga*MTg4NzMzNTA0LjE2OTg5MjkzMjM.*_ga_CW55HF8NVT*MTY5OTAyODY5Ni41LjEuMTY5OTAyODc4My42MC4wLjA."
-              alt=""
+src="/images/solvem.jpg"                alt=""
               className="w-[100%] sm500:mt-6 sm300:mt-2 lg:mt-0 h-[80%] sm300:flex lg:hidden sm500:hidden"
             />
           </div>
