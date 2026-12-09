@@ -45,7 +45,7 @@ src="/detergents.jpg"          alt=""
       </div>{" "}
       <div className="lg:w-[20%] sm300:w-[65%] sm500:w-[20%]  sm500:h-[100%] lg:h-full flex flex-col items-center justify-start lg:mt-0 sm300:mt-8 sm500:mt-0 ">
         <img
-          className="rounded-[15px] lg:h-[60%] min-h-[80px] min-w-[80px] lg:min-h-[230px] lg:min-w-[240px] sm300:hidden sm500:flex "
+          className="rounded-[15px] lg:h-[60%] min-h-[80px] min-w-[80px] lg:min-h-[230px] lg:min-w-[240px]  "
           src="./Rectangle13.jpg"
           alt=""
         />
